@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fc;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #25245c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main Section */
+.pricing-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.pricing-section h1 {
+    font-size: 35px;
+    color: #25245c;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Toggle Buttons */
+.toggle {
+    margin-bottom: 40px;
+}
+
+.toggle button {
+    padding: 12px 22px;
+    border: none;
+    background-color: white;
+    color: #25245c;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 15px;
+}
+
+.toggle button.active {
+    background-color: #6258df;
+    color: white;
+}
+
+/* Pricing Container */
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Pricing Cards */
+.card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.card h2 {
+    color: #25245c;
+    margin-bottom: 12px;
+}
+
+.card h1 {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.unit {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Popular Card */
+.popular {
+    border: 3px solid #6258df;
+}
+
+.ribbon {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #6258df;
+    color: white;
+    padding: 6px 10px;
+    font-size: 11px;
+    border-radius: 4px;
+}
+
+.best {
+    background-color: #168b72;
+}
+
+/* Features */
+.card ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.card ul li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Choose Buttons */
+.choose-btn {
+    background-color: #6258df;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.choose-btn:hover {
+    background-color: #3930a5;
+}
+
+/* Footer */
+footer {
+    background-color: #25245c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 800px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .popular {
+        order: -1;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}

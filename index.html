@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Nova Plans</h2>
+    </header>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your Perfect Plan</h1>
+        <p class="subtitle">Simple pricing for everyone</p>
+
+        <!-- Monthly and Yearly Toggle -->
+        <div class="toggle">
+
+            <button id="monthly" class="active"
+                aria-pressed="true">
+                Monthly
+            </button>
+
+            <button id="yearly" aria-pressed="false">
+                Yearly (Save 20%)
+            </button>
+
+        </div>
+
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <div class="card">
+
+                <h2>Starter</h2>
+                <p>Perfect for beginners</p>
+
+                <h1>₹<span class="price"
+                    data-monthly="499"
+                    data-yearly="4790">499</span></h1>
+
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>1 Project</li>
+                    <li>5 GB Storage</li>
+                    <li>Basic Templates</li>
+                    <li>Email Support</li>
+                    <li>Basic Analytics</li>
+                </ul>
+
+                <button class="choose-btn">Get Started</button>
+
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="card popular">
+
+                <span class="ribbon">POPULAR</span>
+
+                <h2>Pro</h2>
+                <p>Best for professionals</p>
+
+                <h1>₹<span class="price"
+                    data-monthly="999"
+                    data-yearly="9590">999</span></h1>
+
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>50 GB Storage</li>
+                    <li>Premium Templates</li>
+                    <li>Priority Support</li>
+                    <li>Advanced Analytics</li>
+                </ul>
+
+                <button class="choose-btn">Choose Pro</button>
+
+            </div>
+
+            <!-- Team Plan -->
+            <div class="card">
+
+                <span class="ribbon best">BEST VALUE</span>
+
+                <h2>Team</h2>
+                <p>Perfect for teams</p>
+
+                <h1>₹<span class="price"
+                    data-monthly="1999"
+                    data-yearly="19190">1999</span></h1>
+
+                <p class="unit">per month</p>
+
+                <ul>
+                    <li>10 Team Members</li>
+                    <li>200 GB Storage</li>
+                    <li>Shared Workspace</li>
+                    <li>Dedicated Support</li>
+                    <li>Team Reports</li>
+                </ul>
+
+                <button class="choose-btn">Choose Team</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Nova Plans. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
